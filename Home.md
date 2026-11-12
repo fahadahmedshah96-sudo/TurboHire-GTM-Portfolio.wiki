@@ -16,9 +16,9 @@ The Context Library gives the portfolio’s GTM agents a shared, structured refe
 
 - [Positioning](https://github.com/fahadahmedshah96-sudo/turbohire-gtm-portfolio/blob/main/context/positioning.md)
 - [Product and claims](https://github.com/fahadahmedshah96-sudo/turbohire-gtm-portfolio/blob/main/context/product-and-claims.md)
-- [Audience and use cases](https://github.com/fahadahmedshah96-sudo/turbohire-gtm-portfolio/blob/main/context/icp-and-use-cases.md)
+- [Audience and use cases](https://github.com/fahadahmedshah96-sudo/turbohire-gtm-portfolio/blob/main/icp-and-use-cases.md)
 - [Voice and format rules](https://github.com/fahadahmedshah96-sudo/turbohire-gtm-portfolio/blob/main/context/voice-and-format-rules.md)
-- [Source priority and claim status](https://github.com/fahadahmedshah96-sudo/turbohire-gtm-portfolio/blob/main/context/source-priority-and-claim-status.md)
+- [Source priority and claim status](https://github.com/fahadahmedshah96-sudo/turbohire-gtm-portfolio/blob/main/source-priority-and-claim-status.md)
 
 ## How the library is used
 
